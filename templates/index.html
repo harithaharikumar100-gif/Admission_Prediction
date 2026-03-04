@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Enter Student Details</h2>
+
+<form action="/predict" method="POST">
+
+    <input type="number" name="gre" placeholder="GRE Score" required>
+    <input type="number" name="toefl" placeholder="TOEFL Score" required>
+    <input type="number" name="rating" placeholder="University Rating (1-5)" required>
+    <input type="number" step="0.1" name="sop" placeholder="SOP Strength (1-5)" required>
+    <input type="number" step="0.1" name="lor" placeholder="LOR Strength (1-5)" required>
+    <input type="number" step="0.01" name="cgpa" placeholder="CGPA (0-10)" required>
+    <input type="number" name="research" placeholder="Research (0 or 1)" required>
+
+    <button type="submit">Predict</button>
+
+</form>
+
+{% endblock %}
